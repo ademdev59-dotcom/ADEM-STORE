@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#09090d">
+<title>ADEM STORE</title>
+<style>
+:root{--bg:#09090d;--panel:#14141c;--panel2:#1b1b25;--red:#ed2638;--red2:#a90e24;--text:#f7f7fb;--muted:#a5a5b4;--line:#2b2b38;--gold:#ffca55}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 85% -10%,#45101c 0,transparent 36%),var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;letter-spacing:.1px}
+button,input,textarea,select{font:inherit}button{cursor:pointer;border:0}.top{position:sticky;top:0;z-index:5;background:#09090deF;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{max-width:1180px;margin:auto;padding:14px 18px;display:flex;align-items:center;gap:18px}.brand{font-size:21px;font-weight:900;letter-spacing:.5px}.brand b{color:var(--red)}.navlinks{display:flex;gap:8px;flex:1;flex-wrap:wrap}.navlinks button,.ghost{background:transparent;color:var(--muted);padding:9px 12px;border-radius:10px}.navlinks button.active,.navlinks button:hover{background:#29151c;color:#fff}.coin-dot{display:inline-block;font-size:25px;line-height: .7;vertical-align:-2px;margin-left:2px;color:#ffdf83;text-shadow:0 0 9px #ffca5570}.points{background:#241e12;border:1px solid #59451d;color:var(--gold);padding:8px 12px;border-radius:30px;font-weight:800;white-space:nowrap}
+main{max-width:1180px;margin:auto;padding:24px 18px 60px}.hero{border:1px solid #632333;border-radius:24px;padding:34px;box-shadow:0 18px 50px #0005;background:linear-gradient(115deg,#301019,#17131d 58%,#11131c);position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:230px;height:230px;border-radius:50%;background:#e51f3820;left:8%;top:-90px;filter:blur(5px)}.eyebrow{color:#ff6574;font-size:13px;font-weight:800}.hero h1{font-size:clamp(30px,5vw,48px);margin:8px 0}.hero p{color:#c4c1cb;max-width:620px;line-height:1.8}.primary{background:linear-gradient(135deg,#fa4052,#bd142c);color:white;padding:11px 17px;border-radius:12px;font-weight:850;box-shadow:0 8px 22px #ed263833;transition:.18s}.primary:hover{filter:brightness(1.12);transform:translateY(-1px)}.secondary{background:#282833;color:#fff;padding:10px 14px;border:1px solid var(--line);border-radius:10px}.sectionhead{display:flex;justify-content:space-between;align-items:center;margin:28px 0 14px;gap:12px}.sectionhead h2{margin:0;font-size:22px}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(225px,1fr));gap:15px}.game{background:var(--panel);border:1px solid var(--line);border-radius:17px;overflow:hidden;transition:.2s}.game:hover{transform:translateY(-4px);border-color:#b83a4c;box-shadow:0 16px 35px #0008}.cover{height:142px;background:linear-gradient(135deg,#34131e,#24243a);display:grid;place-items:center;overflow:hidden;color:#ff7180;font-size:38px}.cover img{width:100%;height:100%;object-fit:cover}.gamebody{padding:14px}.gamebody h3{margin:0 0 7px}.meta{display:flex;justify-content:space-between;color:var(--muted);font-size:12px;margin:10px 0}.price{color:var(--gold);font-weight:900}.row{display:flex;gap:9px;align-items:center;flex-wrap:wrap}.row>*{flex:1}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}.tab{padding:9px 13px;border-radius:10px;background:#171720;color:#bbb;border:1px solid var(--line)}.tab.active{background:#3a151e;color:#fff;border-color:#8d2638}.panel{background:linear-gradient(145deg,#181821,#111118);border:1px solid #30303d;border-radius:18px;padding:20px;margin:14px 0;box-shadow:0 12px 30px #0003}.formgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.field{display:flex;flex-direction:column;gap:7px}.field.full{grid-column:1/-1}label{font-size:13px;color:#d5d3dc;font-weight:700}input,textarea,select{width:100%;background:#0e0e15;color:#fff;border:1px solid #353542;border-radius:10px;padding:11px;outline:none}input:focus,textarea:focus,select:focus{border-color:var(--red)}textarea{min-height:85px;resize:vertical}.notice{background:#251c12;border:1px solid #5c4520;color:#f2d89d;border-radius:12px;padding:12px;line-height:1.7;font-size:13px}.danger{background:#2b151a;border:1px solid #74303b;color:#ffb8c0}.task{padding:14px;background:#101018;border:1px solid var(--line);border-radius:13px;margin:10px 0}.task h3{margin:0 0 5px}.badge{font-size:11px;border-radius:30px;padding:4px 8px;background:#292936;color:#ddd}.hidden{display:none!important}.empty{text-align:center;padding:30px;color:var(--muted);border:1px dashed #393946;border-radius:14px}.footer{text-align:center;color:#777786;padding:30px 10px;border-top:1px solid var(--line);font-size:12px}.small{font-size:12px;color:var(--muted);line-height:1.7}.adminlock{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}.filelabel{display:inline-block;background:#22222d;border:1px dashed #555;padding:10px;border-radius:10px;color:#ddd;font-size:13px}
+@media(max-width:650px){.nav{gap:8px;flex-wrap:wrap}.navlinks{order:3;flex-basis:100%;overflow:auto;flex-wrap:nowrap}.navlinks button{white-space:nowrap}.points{margin-right:auto}.formgrid{grid-template-columns:1fr}.hero{padding:23px}.sectionhead{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header class="top"><div class="nav">
+ <div class="brand">ADEM <b>STORE</b></div>
+ <div class="navlinks">
+  <button class="active" data-page="games">الألعاب</button>
+  <button data-page="tasks">المهام</button>
+  <button data-page="account">حسابي</button>
+  <button data-page="owner">لوحة المالك</button>
+ </div>
+ <div class="points"><span class="coin-dot">•</span> <span id="pointsTop">0</span> نقطة</div>
+</div></header>
+<main>
+<section id="page-games">
+ <div class="hero"><div class="eyebrow">منصتك للألعاب الرقمية</div><h1>اكتشف لعبتك القادمة</h1><p>مرحباً بك في ADEM STORE. اجمع النقاط من المهام، ثم استخدمها للحصول على الألعاب المتاحة في المتجر.</p><button class="primary" onclick="go('tasks')">اكسب نقاطاً الآن</button></div>
+ <div class="sectionhead"><h2>مكتبة الألعاب</h2><span class="muted" id="gameCount">0 لعبة</span></div>
+ <div class="grid" id="gamesGrid"></div>
+</section>
+<section id="page-tasks" class="hidden">
+ <div class="sectionhead"><h2>المهام والمكافآت</h2><span class="points">نقطة <span id="pointsTasks">0</span> نقطة</span></div>
+ <p class="muted">أكمل المهمة وأرسل صورة إثبات. تضاف النقاط بعد مراجعة المالك وقبول الإثبات.</p>
+ <div id="tasksList"></div>
+ <div class="panel"><h3>إثبات المهمة</h3><div class="field"><label>اختر المهمة</label><select id="proofTask"></select></div><div class="field" style="margin-top:12px"><label>صورة الإثبات</label><input id="proofImage" type="file" accept="image/*"></div><button class="primary" style="margin-top:12px" onclick="sendProof()">إرسال الإثبات للمراجعة</button></div>
+</section>
+<section id="page-account" class="hidden">
+ <div class="sectionhead"><h2>حسابي</h2></div>
+ <div class="panel"><div class="row"><div><div class="muted">رصيدك الحالي</div><div style="font-size:34px;color:var(--gold);font-weight:900">نقطة <span id="accountPoints">0</span></div></div><div><div class="muted">مشترياتي</div><div style="font-size:25px;font-weight:800" id="purchaseCount">0</div></div></div></div>
+ <h3>الألعاب التي اشتريتها</h3><div id="myPurchases" class="empty">لم تشترِ أي لعبة بعد.</div>
+ <h3>إثباتاتي</h3><div id="myProofs" class="empty">لا توجد إثباتات بعد.</div>
+</section>
+<section id="page-owner" class="hidden">
+ <div class="tabs"><button class="tab active" data-tab="addgame">إضافة لعبة</button><button class="tab" data-tab="managegames">إدارة الألعاب</button><button class="tab" data-tab="managetasks">إدارة المهام</button><button class="tab" data-tab="proofs">طلبات الإثبات</button></div>
+ <div id="tab-addgame" class="panel">
+  <h3>نشر لعبة جديدة</h3>
+  <div class="formgrid">
+   <div class="field"><label>اسم اللعبة</label><input id="gName" placeholder="مثلاً: ADEM Adventure"></div>
+   <div class="field"><label>سعر النسخة بالنقاط</label><input id="gPrice" type="number" min="0" placeholder="50"></div>
+   <div class="field"><label>عدد النسخ المتاحة</label><input id="gStock" type="number" min="0" placeholder="20"></div>
+   <div class="field"><label>صيغة ملف اللعبة</label><select id="gType"><option>APK</option><option>ZIP</option><option>HTML</option></select></div>
+   <div class="field full"><label>وصف اللعبة</label><textarea id="gDesc" placeholder="اكتب وصفاً قصيراً للعبة..."></textarea></div>
+   <div class="field"><label>صورة اللعبة</label><input id="gImage" type="file" accept="image/*"></div>
+   <div class="field"><label>ملف اللعبة</label><input id="gFile" type="file" accept=".apk,.zip,.html,.htm"></div>
+  </div>
+  <button class="primary" style="margin-top:15px" onclick="addGame()">إضافة إلى المتجر</button>
+  
+ </div>
+ <div id="tab-managegames" class="panel hidden"><h3>الألعاب المنشورة</h3><div id="ownerGames"></div></div>
+ <div id="tab-managetasks" class="panel hidden">
+  <h3>إضافة مهمة جديدة</h3><div class="formgrid">
+   <div class="field"><label>عنوان المهمة</label><input id="tName" placeholder="مثلاً: شاهد الفيديو"></div>
+   <div class="field"><label>المكافأة بالنقاط</label><input id="tReward" type="number" min="1" placeholder="10"></div>
+   <div class="field full"><label>شرح المهمة</label><textarea id="tDesc" placeholder="اشرح المطلوب من المستخدم..."></textarea></div>
+  </div><button class="primary" style="margin-top:12px" onclick="addTask()">نشر المهمة</button><div id="ownerTasks" style="margin-top:15px"></div>
+ </div>
+ <div id="tab-proofs" class="panel hidden"><h3>مراجعة الإثباتات</h3><div id="ownerProofs"></div></div>
+</section>
+</main>
+<footer class="footer">ADEM STORE © 2026 — نسخة واجهة أولية قابلة للتطوير</footer>
+<script>
+const $=id=>document.getElementById(id);
+if(localStorage.getItem('adem_points_reset_v1')!=='yes'){localStorage.setItem('adem_points','0');localStorage.setItem('adem_points_reset_v1','yes');}
+let points=Number(localStorage.getItem('adem_points')??0);
+let games=JSON.parse(localStorage.getItem('adem_games')||'[]');
+let tasks=JSON.parse(localStorage.getItem('adem_tasks')||'[]');
+let proofs=JSON.parse(localStorage.getItem('adem_proofs')||'[]');
+let purchases=JSON.parse(localStorage.getItem('adem_purchases')||'[]');
+function save(){localStorage.setItem('adem_points',points);localStorage.setItem('adem_games',JSON.stringify(games));localStorage.setItem('adem_tasks',JSON.stringify(tasks));localStorage.setItem('adem_proofs',JSON.stringify(proofs));localStorage.setItem('adem_purchases',JSON.stringify(purchases));render()}
+function go(page){document.querySelectorAll('main>section').forEach(s=>s.classList.add('hidden'));$('page-'+page).classList.remove('hidden');document.querySelectorAll('.navlinks button').forEach(b=>b.classList.toggle('active',b.dataset.page===page));render()}
+document.querySelectorAll('.navlinks button').forEach(b=>b.onclick=()=>go(b.dataset.page));
+document.querySelectorAll('.tabs .tab').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tabs .tab').forEach(x=>x.classList.remove('active'));b.classList.add('active');['addgame','managegames','managetasks','proofs'].forEach(t=>$('tab-'+t).classList.toggle('hidden',t!==b.dataset.tab))});
+function addGame(){let name=$('gName').value.trim(),price=Number($('gPrice').value),stock=Number($('gStock').value),file=$('gFile').files[0],img=$('gImage').files[0];if(!name||!Number.isFinite(price)||price<0||!Number.isInteger(stock)||stock<0||!file){alert('أدخل الاسم والسعر والنسخ واختر ملف اللعبة.');return}let game={id:Date.now(),name,price,stock,type:$('gType').value,desc:$('gDesc').value,fileName:file.name,imageName:img?.name||'',image:img?URL.createObjectURL(img):'',fileUrl:URL.createObjectURL(file)};games.push(game);['gName','gPrice','gStock','gDesc','gFile','gImage'].forEach(id=>$(id).value='');save();alert('أضيفت اللعبة في هذه المعاينة على هذا الجهاز.')}
+function addTask(){let name=$('tName').value.trim(),reward=Number($('tReward').value);if(!name||!Number.isInteger(reward)||reward<1){alert('أدخل عنوان المهمة ومكافأة صحيحة.');return}tasks.push({id:Date.now(),name,reward,desc:$('tDesc').value});$('tName').value='';$('tReward').value='';$('tDesc').value='';save();alert('أضيفت المهمة في المعاينة.')}
+function buy(id){let g=games.find(x=>x.id===id);if(!g||g.stock<1){alert('هذه اللعبة غير متاحة حالياً.');return}if(points<g.price){alert('نقاطك غير كافية. أكمل المهام أولاً.');return}if(!g.fileUrl){alert('ملف اللعبة غير متاح في هذه المعاينة.');return}points-=g.price;g.stock--;purchases.push({id:g.id,name:g.name,type:g.type,fileUrl:g.fileUrl,fileName:g.fileName});save();let a=document.createElement('a');a.href=g.fileUrl;a.download=g.fileName||g.name;a.click();alert('تم خصم النقاط وبدء تنزيل الملف في هذه المعاينة.')}
+function sendProof(){let taskId=Number($('proofTask').value),f=$('proofImage').files[0],t=tasks.find(x=>x.id===taskId);if(!t||!f){alert('اختر مهمة وصورة إثبات.');return}proofs.push({id:Date.now(),taskId,name:t.name,reward:t.reward,imageName:f.name,status:'قيد المراجعة'});save();$('proofImage').value='';alert('تم تسجيل الإثبات محلياً في هذه المعاينة.')}
+function decide(id,ok){let p=proofs.find(x=>x.id===id);if(!p||p.status!=='قيد المراجعة')return;p.status=ok?'مقبول':'مرفوض';if(ok)points+=p.reward;save()}
+function delGame(id){if(confirm('حذف اللعبة؟')){games=games.filter(x=>x.id!==id);save()}}
+function delTask(id){if(confirm('حذف المهمة؟')){tasks=tasks.filter(x=>x.id!==id);save()}}
+function render(){
+ $('pointsTop').textContent=points;$('pointsTasks').textContent=points;$('accountPoints').textContent=points;$('purchaseCount').textContent=purchases.length;$('gameCount').textContent=games.length+' لعبة';
+ $('gamesGrid').innerHTML=games.length?games.map(g=>`<article class="game"><div class="cover">${g.image?`<img src="${g.image}" alt="">`:'🎮'}</div><div class="gamebody"><h3>${esc(g.name)}</h3><div class="small">${esc(g.desc||'لعبة رقمية من ADEM STORE')}</div><div class="meta"><span>${esc(g.type)}</span><span>${g.stock} نسخة متاحة</span></div><div class="row"><span class="price">${g.price} نقطة</span><button class="primary" onclick="buy(${g.id})" ${g.stock<1?'disabled':''}>شراء وتحميل</button></div></div></article>`).join(''):'<div class="empty" style="grid-column:1/-1">لا توجد ألعاب بعد. ستظهر الألعاب هنا عندما يضيفها المالك.</div>';
+ $('tasksList').innerHTML=tasks.length?tasks.map(t=>`<div class="task"><div class="row"><div><h3>${esc(t.name)}</h3><div class="small">${esc(t.desc||'أكمل المهمة وأرسل صورة الإثبات.')}</div></div><span class="price">+${t.reward} نقطة</span></div></div>`).join(''):'<div class="empty">لا توجد مهام منشورة حالياً.</div>';
+ $('proofTask').innerHTML=tasks.map(t=>`<option value="${t.id}">${esc(t.name)} (+${t.reward})</option>`).join('')||'<option value="">لا توجد مهام</option>';
+ $('ownerGames').innerHTML=games.map(g=>`<div class="task row"><div><b>${esc(g.name)}</b><div class="small">${g.stock} نسخة • ${g.price} نقطة • ${esc(g.type)}</div></div><button class="secondary" onclick="delGame(${g.id})">حذف</button></div>`).join('')||'<div class="empty">لا توجد ألعاب.</div>';
+ $('ownerTasks').innerHTML=tasks.map(t=>`<div class="task row"><div><b>${esc(t.name)}</b><div class="small">${t.reward} نقطة</div></div><button class="secondary" onclick="delTask(${t.id})">حذف</button></div>`).join('')||'<div class="empty">لا توجد مهام.</div>';
+ $('ownerProofs').innerHTML=proofs.map(p=>`<div class="task"><div class="row"><div><b>${esc(p.name)}</b><div class="small">الصورة: ${esc(p.imageName)} • المكافأة ${p.reward} نقطة</div><span class="badge">${p.status}</span></div>${p.status==='قيد المراجعة'?`<button class="primary" onclick="decide(${p.id},true)">قبول</button><button class="secondary" onclick="decide(${p.id},false)">رفض</button>`:''}</div></div>`).join('')||'<div class="empty">لا توجد إثباتات للمراجعة.</div>';
+ $('myPurchases').innerHTML=purchases.length?purchases.map(p=>`<div class="task">${esc(p.name)} — ${esc(p.type)}</div>`).join(''):'لم تشترِ أي لعبة بعد.';
+ $('myProofs').innerHTML=proofs.length?proofs.map(p=>`<div class="task">${esc(p.name)} — ${p.status}</div>`).join(''):'لا توجد إثباتات بعد.';
+}
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+render();
+</script>
+</body></html>
